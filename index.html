@@ -185,7 +185,7 @@ const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const COL=['#2f6fe0','#f26a1b','#1f8a5b','#f0b91c','#f4f4f6','#aeb3bd','#d9121b','#7a4fd0'];
 const tint=v=>{let n=0;for(const c of v.marque+v.modele)n=(n*31+c.charCodeAt(0))%997;return COL[n%8]};
 const CAT=['Compacts','Sedans','SUVs','Coupes','Muscle','Classics','Sports','Super','Utility','Vans','Cycles','Commercial','Service'];
-const BRANDS='Albany,Annis,Benefactor,BF,Bike,Bollokan,Bordeaux,Bravado,Brute,Canis,Chariot,Cheval,Classique,Coil,Declasse,Dewbauchee,Dinka,Dundreary,Emperor,Endurex,Enus,Fathom,Gallivanter,Grotti,Hijak,HVY,Imponte,Invetero,Jacksheepe,Karin,Lampadati,LCC,Maibatsu,Mammoth,Maxwell,MTL,Nagasaki,Obey,Ocelot,Överflöd,Pegassi,Penaud,Pfister,Principe,Progen,RatloaderII,RUNE,Schyster,Stanley,Toundra,Tri-Cycles,Truffade,Übermacht,Vapid,Vulcar,Weeny,Whippet,Willard,Zirconium'.split(',');
+const BRANDS='Albany,Annis,Benefactor,BF,Bike,Bollokan,Bordeaux,Bravado,Brute,Canis,Chariot,Cheval,Classique,Coil,Declasse,Dewbauchee,Dinka,Dundreary,Emperor,Endurex,Enus,Fathom,Gallivanter,Grotti,Hijak,HVY,Imponte,Invetero,Jacksheepe,Karin,Lampadati,LCC,Maibatsu,Mammoth,Maxwell,MTL,Nagasaki,Obey,Ocelot,Överflöd,Pegassi,Penaud,Pfister,Principe,Progen,Ratloader2,RUNE,Schyster,Stanley,Toundra,Tri-Cycles,Truffade,Übermacht,Vapid,Vulcar,Weeny,Whippet,Willard,Zirconium'.split(',');
 const OLD={'Coupé':'Coupes',Cabriolet:'Sports',Berline:'Sedans',Break:'Sedans',Citadine:'Compacts',SUV:'SUVs',Utilitaire:'Utility'};
 const KIND={Compacts:'compact',Sedans:'berline',Classics:'berline',SUVs:'suv',Super:'super',Utility:'pickup',Vans:'van',Service:'van',Commercial:'truck'};
 const SH={
